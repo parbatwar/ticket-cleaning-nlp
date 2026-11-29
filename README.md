@@ -2,9 +2,9 @@
 
 Submission for the TechKraft Inc AI Intern pre-hiring assignment.
 
-- **Part 1** — cleaning noisy helpdesk tickets and basic NLP preprocessing
-- **Part 2** — calling a public REST API with error handling and a fallback
-- **Part 3** — written answers on prompt engineering, RAG chunking and AI safety, in [`ANSWERS.md`](ANSWERS.md)
+- **Part 1**: cleaning noisy helpdesk tickets and basic NLP preprocessing
+- **Part 2**: calling a public REST API with error handling and a fallback
+- **Part 3**: written answers on prompt engineering, RAG chunking and AI safety, in [`ANSWERS.md`](ANSWERS.md)
 
 ## Project structure
 
