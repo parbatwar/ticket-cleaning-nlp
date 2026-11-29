@@ -1,4 +1,4 @@
-# Ticket Cleaning & NLP : TechKraft AI Intern Take-Home
+# Ticket Cleaning & NLP: TechKraft AI Intern Take-Home
 
 Submission for the TechKraft Inc AI Intern pre-hiring assignment.
 
@@ -115,7 +115,7 @@ On failure it logs the cause and returns two fallback documents instead:
   so the output is reproducible against the specification.
 - Stemming (the optional bonus) uses simple suffix rules rather than NLTK or
   spaCy, keeping Part 1 free of third-party dependencies. Length guards stop
-  over-stemming short words : without them, `days` becomes `dai`. The `es` rule
+  over-stemming short words; without them, `days` becomes `dai`. The `es` rule
   applies only after a sibilant (`boxes` → `box`, `dishes` → `dish`); elsewhere
   the plural marker is just `s`, so `employees` → `employee`.
 - Invalid tickets are skipped **without** their `ticket_id` being recorded as
@@ -136,7 +136,7 @@ On failure it logs the cause and returns two fallback documents instead:
   is last; otherwise it would catch everything and the specific messages would
   never appear.
 - `ValueError` is caught in addition to the exceptions named in the brief, because
-  `response.json()` raises it when the body is not valid JSON : for example when
+  `response.json()` raises it when the body is not valid JSON, for example when
   a server returns an HTML error page. The fallback exists so downstream code
   never crashes, and this is another way it could.
 - The success path sits in the `try`/`else` block rather than inside `try`, so a
@@ -163,7 +163,7 @@ fetch_documents(timeout=0.001)                                            # Time
 All three log a distinct error and return the two fallback documents.
 
 **A 404 is not an exception.** `requests.get()` does not raise on a non-200
-response : the request succeeded, the answer was simply an error code. Without
+response. The request succeeded; the answer was simply an error code. Without
 `response.raise_for_status()` the script would continue and attempt to parse an
 error page as JSON. This is the easiest failure in Part 2 to miss.
 
@@ -175,7 +175,7 @@ crude.
 
 **A bug found while documenting.** The first version of the stemmer stripped `es`
 from any word ending in it, so `employees` became `employe` while `employee` was
-left unchanged : the two never unified, which defeats the purpose of stemming.
+left unchanged, so the two never unified, which defeats the purpose of stemming.
 Restricting the `es` rule to words whose stem ends in a sibilant fixed it. The
 lesson was that writing down what the code *should* do is a reasonable way to
 find out what it actually does; the bug was invisible in the output because
