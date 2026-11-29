@@ -1,4 +1,4 @@
-# Ticket Cleaning & NLP: TechKraft AI Intern Take-Home
+# Ticket Cleaning & NLP
 
 Submission for the TechKraft Inc AI Intern pre-hiring assignment.
 
