@@ -1,11 +1,6 @@
 """
-Task 1: Clean noisy helpdesk tickets and run basic NLP preprocessing.
-
 Removes duplicates and unusable rows, normalises the query text, tokenises it,
 and reports category counts and the most frequent keywords.
-
-Uses the standard library only. Run:
-    python task1_nlp_cleaner.py
 """
 
 import json
@@ -75,10 +70,6 @@ def clean_tickets(tickets):
 def simple_stem(word):
     """
     Strip common suffixes so word variants count as one keyword.
-
-    Length guards prevent over-stemming short words ("days" -> "dai"). The "es"
-    rule only applies after a sibilant ("boxes" -> "box"); elsewhere the plural
-    is just "s", so "employees" -> "employee" rather than "employe".
     """
     if word.endswith("ies") and len(word) > 5:
         return word[:-3] + "y"

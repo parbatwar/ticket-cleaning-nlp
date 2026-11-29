@@ -1,11 +1,6 @@
 """
-Task 2: Fetch sample posts from a public REST API and reshape them into documents.
-
 Handles network failures gracefully: if the request fails for any reason, a small
 set of fallback documents is returned so downstream code keeps working.
-
-Run:
-    python task2_api_client.py
 """
 
 import logging
